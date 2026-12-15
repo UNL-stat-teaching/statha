@@ -1,0 +1,23 @@
+---
+title: "STAT XXX"
+subtitle: "University of Nebraska--Lincoln"
+about: 
+  template: jolla
+  links:
+    - icon: house
+      text: All courses
+      href: https://UNL-stat-teaching.github.io/
+    - icon: bi-mortarboard-fill
+      text: Canvas
+      href: https://mynu.instructure.com
+---
+
+This is the course homepage. 
+
+**Course description:**
+
+You can bookmark the page using:
+
+**unl-stat-teaching.github.io/repository-name**
+
+Make sure that the page is enabled in GitHub by going to Settings -> Pages -> Branch: main "/docs" -> Save

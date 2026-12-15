@@ -1,0 +1,29 @@
+project: 
+  type: website
+  output-dir: docs
+  resources:
+    - "*.pdf"
+    - "*.docx"
+    - "*.doc"
+    - "*.xlsx"
+    - "*.sas"
+    - ".r"
+    - "!99-hidden/"
+  render:
+    - "*.qmd"
+
+website:
+  title: "STAT XXX"
+  navbar:
+    left: 
+      - text: "Assignments"
+        href: 1-assignments/assignments.qmd
+      - text: "Notes"
+        href: 2-notes/notes.qmd
+  
+format:
+  html: 
+    theme: journal
+
+execute:
+  freeze: true

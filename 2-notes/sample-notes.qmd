@@ -1,0 +1,22 @@
+---
+title: "1 - First Lecture"
+subtitle: "STAT XXX"
+format: 
+  revealjs:
+    smaller: true
+    footer: "STAT XXX"
+---
+
+## Slide 1
+
+This is the first slide.
+
+## Slide 2
+
+This is the second slide.
+
+# New section
+
+## Slide 3
+
+This is the third slide.

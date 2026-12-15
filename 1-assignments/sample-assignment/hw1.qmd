@@ -1,0 +1,10 @@
+---
+title: "Assignment 1"
+date: "2026-12-09"
+date-format: "MMMM D, YYYY [by 5 p.m.]"
+published-title: "Due date"
+format: html
+---
+
+This is a sample assignment. 
+

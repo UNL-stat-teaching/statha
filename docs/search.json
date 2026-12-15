@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "2-notes/sample-notes.html#slide-1",
+    "href": "2-notes/sample-notes.html#slide-1",
+    "title": "1 - First Lecture",
+    "section": "Slide 1",
+    "text": "Slide 1\nThis is the first slide."
+  },
+  {
+    "objectID": "2-notes/sample-notes.html#slide-2",
+    "href": "2-notes/sample-notes.html#slide-2",
+    "title": "1 - First Lecture",
+    "section": "Slide 2",
+    "text": "Slide 2\nThis is the second slide."
+  },
+  {
+    "objectID": "2-notes/sample-notes.html#slide-3",
+    "href": "2-notes/sample-notes.html#slide-3",
+    "title": "1 - First Lecture",
+    "section": "Slide 3",
+    "text": "Slide 3\nThis is the third slide."
+  },
+  {
+    "objectID": "1-assignments/sample-assignment/hw1.html",
+    "href": "1-assignments/sample-assignment/hw1.html",
+    "title": "Assignment 1",
+    "section": "",
+    "text": "This is a sample assignment."
+  },
+  {
+    "objectID": "1-assignments/assignments.html",
+    "href": "1-assignments/assignments.html",
+    "title": "Assignments",
+    "section": "",
+    "text": "Unless otherwise stated, all assignments are due by 5 p.m. on Canvas.\n\n\n\nProject\nDue date\nData\nSolutions\nNotes\n\n\n\n\nSample Assignment\nDecember 9, 2026"
+  },
+  {
+    "objectID": "2-notes/notes.html",
+    "href": "2-notes/notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "STAT XXX Syllabus"
+  },
+  {
+    "objectID": "2-notes/notes.html#section-1",
+    "href": "2-notes/notes.html#section-1",
+    "title": "Notes",
+    "section": "Section 1",
+    "text": "Section 1\nThis is where course notes go."
+  },
+  {
+    "objectID": "2-notes/notes.html#section-2",
+    "href": "2-notes/notes.html#section-2",
+    "title": "Notes",
+    "section": "Section 2",
+    "text": "Section 2\nThis is a section that requires two columns.\n\n\nThis is column 1\n\nThis is column 2"
+  },
+  {
+    "objectID": "2-notes/notes.html#section-3",
+    "href": "2-notes/notes.html#section-3",
+    "title": "Notes",
+    "section": "Section 3",
+    "text": "Section 3\nHere are some examples of using different document types. All of these were created elsewhere and without a Quarto document.\n\nsample.docx\nsample.pdf\nsample.xlsx\nsample.csv\n\nIf notes are made using a qmd file, reference the filepath with the .qmd extension.\n\nLecture 1"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "STAT XXX",
+    "section": "",
+    "text": "This is the course homepage.\nCourse description:\nYou can bookmark the page using:\nunl-stat-teaching.github.io/repository-name\nMake sure that the page is enabled in GitHub by going to Settings -&gt; Pages -&gt; Branch: main “/docs” -&gt; Save"
+  }
+]

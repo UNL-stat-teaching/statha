@@ -1,0 +1,66 @@
+---
+format: 
+  pdf:
+    fontsize: 11pt
+    geometry: margin=1in
+    colorlinks: true
+    linkcolor: red
+    urlcolor: red
+    include-in-header:
+      text: |
+        \usepackage{fancyhdr}
+        \pagestyle{fancy}
+        \fancyhf{}
+        \fancyhead[L]{STAT XXX}
+        \fancyhead[C]{Course Name}
+        \fancyhead[R]{Semester YYYY}
+        \fancyfoot[R]{Page \thepage}
+---
+
+Instructor: Reka Howard \
+Office: Hardin Hall 343C \
+Office hours: \
+E-mail: [rekahoward@unl.edu](mailto:rekahoward@unl.edu)\
+
+Lab Instructor: \
+Office: \
+Office hours: \
+E-mail: \
+
+# Course Description
+
+*Prerequisites: none*
+
+Description of the course. I like to copy and paste from the course catalog.
+
+Required texts: \
+Recommended texts: 
+
+# Grades
+
+Your overall course grade percentage guarantees the following grade for the course.
+
+| Letter Grade | + | | - |
+| :-----: | :---: | :---: | :---: | :---: |
+| A | | 93 | 90 |
+| B | 87 |  83 | 80 |
+| C | 77 | 73 | 70 |
+| D | 67 | 63 | 60 | 
+| F | | <60 | |
+
+\newpage
+
+# UNL Course Policies and Resources
+
+Students are responsible for knowing the university policies and resources found on this page: <https://go.unl.edu/coursepolicies>
+
+- University-wide Attendance Policy
+- Academic Honesty Policy
+- Services for Students with Disabilities
+- Mental Health and Well-Being Resources
+- Final Exam Schedule
+- Fifteenth Week Policy
+- Emergency Procedures
+- Diversity & Inclusiveness
+- Title IX Policy
+- Other Relevant University-Wide Policies
